@@ -1,0 +1,5 @@
+,ADF_stat,ADF_p,KPSS_stat,KPSS_p
+Monthly sales,-4.4936,0.0002,0.6433,0.0187
+First difference,-9.0557,0.0,0.2725,0.1
+Seasonal difference (12),-1.486,0.5404,0.466,0.0493
+First + seasonal difference,-4.4779,0.0002,0.4785,0.0465
