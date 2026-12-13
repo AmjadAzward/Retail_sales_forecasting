@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 215">
+<defs><linearGradient id="g"><stop stop-color="#131d42"/><stop offset="1" stop-color="#4835ac"/></linearGradient></defs>
+<rect width="1100" height="215" rx="20" fill="url(#g)"/>
+<g font-family="Arial,sans-serif"><text x="48" y="57" fill="#51edd0" font-size="17" letter-spacing="4">SUPERSTORE   /   TIME SERIES</text>
+<text x="45" y="123" fill="white" font-size="52" font-weight="bold">Retail Sales Forecasting</text>
+<text x="48" y="168" fill="#dedcff" font-size="21">48 months of sales   •   5 models   •   6 months ahead</text></g>
+<path d="M746 173V99m56 74v-52m56 52V48m56 125V93m56 80V73m56 100V65" stroke="#a494ff" stroke-width="30" opacity=".45"/>
+<path d="M746 99l56 22 56-73 56 45 56-20 56-8" stroke="#51edd0" stroke-width="6" fill="none" stroke-linejoin="round"/><circle cx="1026" cy="65" r="9" fill="#fff"/>
+</svg>

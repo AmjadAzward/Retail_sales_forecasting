@@ -1,0 +1,5 @@
+superstore_sales.csv
+*.ipynb
+*.docx
+*.pdf
+figures/

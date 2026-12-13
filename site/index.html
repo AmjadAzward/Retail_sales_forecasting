@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retail Sales Forecasting | Superstore</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 5% 40px;max-width:1100px;background:#f4f5fc;color:#172045;font:16px/1.55 system-ui;font-variant-numeric:tabular-nums}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0;font-weight:700}
+nav{justify-content:start}
+a{color:#5135ba;font-weight:650}
+section,main{padding:clamp(20px,4vw,42px);border-radius:22px}
+section{background:linear-gradient(115deg,#131d42,#4835ac);color:white}
+label,.head{font-size:12px;letter-spacing:1.5px;font-weight:700;text-transform:uppercase}
+label{color:#66f4d9}
+h1{font-size:clamp(40px,7vw,68px);margin:6px 0;line-height:1.2}
+p{margin:8px 0 0}
+main{background:white;margin:20px 0;box-shadow:0 8px 32px #22235d09}
+h2{margin:0;font-size:24px}
+.row{display:grid;grid-template-columns:95px 1fr 90px 180px;align-items:center;gap:16px;padding:12px 0;text-align:right}
+strong{text-align:left}
+.track,span{display:block;height:18px;border-radius:5px;background:#efedfc}
+span{background:linear-gradient(90deg,#5942cd,#8271f6)}
+small,.head,footer{color:#59617b}
+.head{margin-top:16px;border-bottom:1px solid #e5e7f1}
+footer{flex-wrap:wrap;font-size:14px}
+@media(max-width:680px){.row{grid-template-columns:76px 1fr 76px;gap:6px;font-size:14px}small{grid-column:1/-1}.head{display:none}small:before{content:'95% interval  ' }header{font-size:14px}}
+</style>
+<header><nav><img src="icon.svg" width="32" alt="">Superstore</nav><a href="https://github.com/AmjadAzward/Retail_sales_forecasting">View on GitHub</a></header>
+<section><label>Sales forecast / Jan – Jun 2019</label><h1>{{total}}</h1>
+<p>Projected sales for six months, based on monthly sales from 2015 through 2018.</p></section>
+<main><h2>Monthly forecast</h2>
+<p>March has the highest estimate. The wide 95% prediction intervals show how much actual sales could vary.</p>
+<div class="row head"><strong>Month</strong><div></div>Forecast<small>95% interval</small></div>
+{{chart}}
+</main>
+<footer>Of five models tested on 2018 sales, SARIMA had the lowest RMSE ($15,492).<a href="forecast.csv" download>Download CSV</a></footer></html>
